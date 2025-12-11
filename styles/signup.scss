@@ -1,0 +1,126 @@
+@use "headerbase" as *;
+
+.main {
+  background-color: #f9f7fd;
+  display: flex;
+  flex-direction: column;
+  height: 750px;
+  width: 900px;
+  border: 1px solid #7575754e;
+  border-radius: 30px;
+  padding: 20px;
+  gap: 30px;
+  margin: 0 auto;
+  margin-top: 100px;
+
+  .registerh2 {
+    font-size: 25px;
+    color: #181d27;
+    text-align: center;
+  }
+
+  .form {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding-bottom: 20px;
+
+    .formdiv {
+      max-width: 600px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+
+      .form-div {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .label {
+          font-size: 17px;
+          color: #181d27;
+          margin-left: 10px;
+        }
+        .input {
+          width: 320px;
+          padding: 14px;
+          border: none;
+          background-color: #ffffff;
+          box-shadow: 2px 2px 5px #7575754e;
+          border-radius: 50px;
+          &:hover {
+            box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4),
+              0 2px 12px rgba(113, 5, 167, 0.3),
+              0 2px 14px rgba(113, 5, 167, 0.2);
+          }
+        }
+      }
+    }
+    .btndiv {
+      max-width: 320px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+
+      .registerbtn {
+        color: #5d5b5b;
+        width: 320px;
+        padding: 20px;
+        border: none;
+        background-color: #ffffff;
+        box-shadow: 2px 2px 5px #7575754e;
+        border-radius: 50px;
+        cursor: pointer;
+        &:hover {
+          box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4),
+            0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .main {
+    width: 650px;
+    .form {
+      .formdiv {
+        .form-div {
+          .input {
+            width: 250px;
+          }
+        }
+      }
+      .btndiv {
+        .registerbtn {
+          width: 250px;
+        }
+      }
+    }
+  }
+}
+@media (max-width: 700px) {
+  .main {
+    width: 400px;
+    height: 1320px;
+    .form {
+      .formdiv {
+        flex-direction: column;
+      }
+    }
+  }
+}
+@media (max-width: 450px) {
+  .main {
+    width: 320px;
+  }
+}

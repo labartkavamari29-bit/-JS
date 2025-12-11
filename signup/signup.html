@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/signup.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="../index.html" class="logo">
+        <img src="../images/Screenshot 2025-11-22 135825.png" alt="" />
+      </a>
+      <label class="burger-menu">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </label>
+      <nav class="navbar">
+        <div class="nav-menu">
+          <div class="category">
+            <button class="category-btn">
+              <i class="bi bi-list"></i>
+              <select id="categorys">
+                <option value="">კატეგორიები</option>
+                <option class="selected" value="2">მობილურები</option>
+                <option class="selected" value="1">ლეპტოპები</option>
+              </select>
+            </button>
+          </div>
+          <div class="search-input">
+            <input
+              type="text"
+              name="search"
+              id="search"
+              placeholder="რას ეძებ?..."
+            />
+            <button class="search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+          <div class="cart">
+            <a href="../cart/cart.html"><i class="bi bi-cart"></i></a>
+          </div>
+          <button class="sign-btn">
+            <i class="bi bi-person-circle"></i>
+            <a href="../signin/signin.html" class="nav-item">შესვლა</a>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <h2 class="registerh2">რეგისტრაცია</h2>
+      <form class="form" id="Form">
+        <div class="formdiv">
+          <div class="form-div">
+            <label for="firstName" class="label">სახელი</label>
+            <input
+              type="text"
+              class="input"
+              id="firstName"
+              name="firstName"
+              required
+              placeholder="სახელი"
+            />
+          </div>
+          <div class="form-div">
+            <label for="lastName" class="label">გვარი</label>
+            <input
+              class="input"
+              type="text"
+              id="lastName"
+              name="lastName"
+              required
+              placeholder="გვარი"
+            />
+          </div>
+        </div>
+        <div class="formdiv">
+          <div class="form-div">
+            <label for="email" class="label">ელ.ფოსტა</label>
+            <input
+              class="input"
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="ელ.ფოსტა"
+            />
+          </div>
+          <div class="form-div">
+            <label for="password" class="label">პაროლი</label>
+            <input
+              class="input"
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="პაროლი"
+            />
+          </div>
+        </div>
+        <div class="formdiv">
+          <div class="form-div">
+            <label for="age" class="label">ასაკი</label>
+            <input
+              class="input"
+              type="number"
+              id="age"
+              name="age"
+              required
+              placeholder="ასაკი"
+            />
+          </div>
+          <div class="form-div">
+            <label for="phone" class="label">ტელ.ნომერი</label>
+            <input
+              class="input"
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+995 5 _ _ _ _ _ _ _ _"
+              required
+            />
+          </div>
+        </div>
+        <div class="formdiv">
+          <div class="form-div">
+            <label for="address" class="label">მისამართი</label>
+            <input
+              class="input"
+              type="text"
+              id="address"
+              name="address"
+              placeholder="მისამართი"
+              required
+            />
+          </div>
+          <div class="form-div">
+            <label for="avatar" class="label">მთავარი სურათის ლინკი</label>
+            <input
+              class="input"
+              type="text"
+              id="avatar"
+              name="avatar"
+              placeholder="https://..................................................................."
+            />
+          </div>
+        </div>
+        <div class="formdiv">
+          <div class="form-div">
+            <label for="gender" class="label">სქესი</label>
+            <select class="input" name="gender" id="gender" required>
+              <option value="">სქესი</option>
+              <option value="MALE">კაცი</option>
+              <option value="FEMALE">ქალი</option>
+            </select>
+          </div>
+          <div class="form-div">
+            <label for="zipcode" class="label">ზიპ.კოდი</label>
+            <input
+              class="input"
+              type="text"
+              name="zipcode"
+              id="zipcode"
+              required
+              placeholder="ზიპ.კოდი"
+            />
+          </div>
+        </div>
+        <div class="btndiv">
+          <button type="submit" class="registerbtn">რეგისტრაცია</button>
+        </div>
+      </form>
+    </main>
+    <script src="./signup.js"></script>
+  </body>
+</html>

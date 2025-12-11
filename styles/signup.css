@@ -1,0 +1,375 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+header {
+  width: 100%;
+  height: 74px;
+  background-color: #f9f7fd;
+  z-index: 200;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  left: 0;
+  top: 0;
+  gap: 120px;
+  flex-shrink: 2;
+}
+header .logo img {
+  width: 220px;
+  height: 40px;
+}
+header .burger-menu {
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  display: none;
+  margin-right: 60px;
+}
+header .burger-menu .line {
+  width: 25px;
+  height: 3px;
+  background-color: #735ea8;
+}
+header .navbar .nav-menu {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+  gap: 50px;
+  margin-right: 60px;
+}
+header .navbar .nav-menu .category-btn {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  width: 170px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+header .navbar .nav-menu .category-btn:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+header .navbar .nav-menu .category-btn #categorys {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  width: 120px;
+  text-align: center;
+  border-radius: 30px;
+  margin-top: 5px;
+  padding: 10px 0;
+  border: none;
+}
+header .navbar .nav-menu .category-btn #categorys:focus {
+  outline: none;
+}
+header .navbar .nav-menu .category-btn .bi-list {
+  font-size: 20px;
+}
+header .navbar .nav-menu .search-input {
+  position: relative;
+}
+header .navbar .nav-menu .search-input input {
+  background-color: #ffffff;
+  width: 374px;
+  height: 40px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #757575;
+  font-size: 15px;
+  padding: 13px;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  transition: all 0.4s ease;
+}
+header .navbar .nav-menu .search-input .search {
+  position: absolute;
+  right: 5px;
+  top: 2px;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  background-color: #735ea8;
+  cursor: pointer;
+}
+header .navbar .nav-menu .search-input .search .bi {
+  font-size: 20px;
+  background-color: #735ea8;
+  color: #ffffff;
+  padding: 5px;
+  border-radius: 50%;
+}
+header .navbar .nav-menu .cart {
+  border: none;
+  border-radius: 50%;
+  padding: 0 20px;
+  width: 40px;
+  height: 40px;
+  background-color: #735ea8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+header .navbar .nav-menu .cart:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+header .navbar .nav-menu .cart a .bi-cart {
+  font-size: 25px;
+  background-color: #735ea8;
+  color: #ffffff;
+  border-radius: 50%;
+  font-weight: bold;
+}
+header .navbar .nav-menu .sign-btn {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  width: 230px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+header .navbar .nav-menu .sign-btn:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+header .navbar .nav-menu .sign-btn .nav-item {
+  text-decoration: none;
+  color: #0f0f0f;
+  font-size: 15px;
+  font-weight: bold;
+  border: 1px solid #d5cdcd;
+  padding: 7px;
+  border-radius: 20px;
+}
+header .navbar .nav-menu .sign-btn .bi-person-circle {
+  font-size: 21px;
+  margin-top: 2px;
+}
+header .navbar .nav-menu #logoutBtn {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  width: 130px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #0f0f0f;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+header .navbar .nav-menu #logoutBtn:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+header .navbar .nav-menu #logoutBtn .bi-box-arrow-right {
+  font-size: 20px;
+}
+
+@media (max-width: 1350px) {
+  header {
+    gap: 40px;
+  }
+  header .navbar .nav-menu {
+    gap: 30px;
+  }
+}
+@media (max-width: 1200px) {
+  header {
+    justify-content: space-between;
+  }
+  header .logo {
+    margin-left: 50px;
+  }
+  header .burger-menu {
+    display: flex;
+  }
+  header .navbar {
+    width: 100vw;
+    height: calc(100vh - 70px);
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    background-color: #735ea8;
+    z-index: 10;
+    transition: all 0.7s ease;
+  }
+  header .navbar.active {
+    right: 0;
+  }
+  header .navbar .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+    height: 100%;
+  }
+  header .navbar .nav-menu .category-btn {
+    display: none;
+  }
+  header .navbar .nav-menu .search-input {
+    display: none;
+  }
+  header .navbar .nav-menu .cart {
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    background-color: #ffffff;
+  }
+  header .navbar .nav-menu .cart a .bi-cart {
+    background-color: #ffffff;
+    color: #0f0f0f;
+  }
+  header .navbar .nav-menu .sign-btn {
+    height: 50px;
+    border-radius: 30px;
+    width: 300px;
+    gap: 5px;
+  }
+  header .navbar .nav-menu .sign-btn .nav-item {
+    font-size: 17px;
+    padding: 10px 15px;
+  }
+  header .navbar .nav-menu .sign-btn .bi-person-circle {
+    font-size: 28px;
+  }
+  header .navbar .nav-menu #logoutBtn {
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+  }
+}
+.main {
+  background-color: #f9f7fd;
+  display: flex;
+  flex-direction: column;
+  height: 750px;
+  width: 900px;
+  border: 1px solid rgba(117, 117, 117, 0.3058823529);
+  border-radius: 30px;
+  padding: 20px;
+  gap: 30px;
+  margin: 0 auto;
+  margin-top: 100px;
+}
+.main .registerh2 {
+  font-size: 25px;
+  color: #181d27;
+  text-align: center;
+}
+.main .form {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 40px;
+  font-size: 20px;
+  margin: 0 auto;
+  border-radius: 15px;
+  padding-bottom: 20px;
+}
+.main .form .formdiv {
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.main .form .formdiv .form-div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.main .form .formdiv .form-div .label {
+  font-size: 17px;
+  color: #181d27;
+  margin-left: 10px;
+}
+.main .form .formdiv .form-div .input {
+  width: 320px;
+  padding: 14px;
+  border: none;
+  background-color: #ffffff;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  border-radius: 50px;
+}
+.main .form .formdiv .form-div .input:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+.main .form .btndiv {
+  max-width: 320px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.main .form .btndiv .registerbtn {
+  color: #5d5b5b;
+  width: 320px;
+  padding: 20px;
+  border: none;
+  background-color: #ffffff;
+  box-shadow: 2px 2px 5px rgba(117, 117, 117, 0.3058823529);
+  border-radius: 50px;
+  cursor: pointer;
+}
+.main .form .btndiv .registerbtn:hover {
+  box-shadow: 0 2px 10px rgba(113, 5, 167, 0.4), 0 2px 12px rgba(113, 5, 167, 0.3), 0 2px 14px rgba(113, 5, 167, 0.2);
+}
+
+@media (max-width: 1000px) {
+  .main {
+    width: 650px;
+  }
+  .main .form .formdiv .form-div .input {
+    width: 250px;
+  }
+  .main .form .btndiv .registerbtn {
+    width: 250px;
+  }
+}
+@media (max-width: 700px) {
+  .main {
+    width: 400px;
+    height: 1320px;
+  }
+  .main .form .formdiv {
+    flex-direction: column;
+  }
+}
+@media (max-width: 450px) {
+  .main {
+    width: 320px;
+  }
+}/*# sourceMappingURL=signup.css.map */
